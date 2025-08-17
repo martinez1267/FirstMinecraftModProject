@@ -1,0 +1,8 @@
+{
+
+    "parent": "item/generated",
+    "textures": {
+        "Layer0": "tutorialmod:item/tutorial"
+    }
+
+}
